@@ -13,11 +13,11 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'],
       manifest: {
-        name: 'PrismKit — Spatial Local Utility Studio',
-        short_name: 'PrismKit',
-        description: 'Privacy-first, 100% offline spatial utility studio with 83 local tools for Web, Windows, and Android.',
-        theme_color: '#050507',
-        background_color: '#050507',
+        name: 'Trove — Offline Pocket Utility Studio',
+        short_name: 'Trove',
+        description: 'Privacy-first, 100% offline utility studio with 83 local tools for Web, Windows, and Android.',
+        theme_color: '#09090b',
+        background_color: '#09090b',
         display: 'standalone',
         icons: [
           {

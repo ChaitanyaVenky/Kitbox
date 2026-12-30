@@ -1,4 +1,4 @@
-name: Deploy PrismKit to GitHub Pages
+name: Deploy Trove to GitHub Pages
 
 on:
   push:

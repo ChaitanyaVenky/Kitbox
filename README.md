@@ -1,19 +1,27 @@
-# PrismKit — Everything Local. Zero Cloud.
+# Trove — Every Tool. Right Here.
 
 **One unified codebase** for **Web (Vercel / PWA)**, **Windows Desktop (Electron `.exe`)**, and **Android (Capacitor `.apk`)** — featuring **83 privacy-first, 100% offline local tools** across **12 studios**.
 
 - **Live Web App (Vercel):** https://prismkit-one.vercel.app
-- **Latest Release & Downloads (`v2.2.0`):** https://github.com/ChaitanyaVenky/LocalForge/releases/tag/v2.2.0
-  - **Windows Desktop Installer (`.exe`):** [Download PrismKit-Setup-2.2.0.exe](https://github.com/ChaitanyaVenky/LocalForge/releases/download/v2.2.0/PrismKit-Setup-2.2.0.exe)
-  - **Android App (`.apk`):** [Download PrismKit-v2.2.0-Android.apk](https://github.com/ChaitanyaVenky/LocalForge/releases/download/v2.2.0/PrismKit-v2.2.0-Android.apk)
+- **GitHub Pages:** https://chaitanyavenky.github.io/LocalForge/
+- **Latest Release & Downloads (`v3.0.0`):** https://github.com/ChaitanyaVenky/LocalForge/releases/tag/v3.0.0
+  - **Windows Desktop Installer (`.exe`):** [Download Trove-Setup-3.0.0.exe](https://github.com/ChaitanyaVenky/LocalForge/releases/download/v3.0.0/Trove-Setup-3.0.0.exe)
+  - **Android App (`.apk`):** [Download Trove-v3.0.0-Android.apk](https://github.com/ChaitanyaVenky/LocalForge/releases/download/v3.0.0/Trove-v3.0.0-Android.apk)
 
 ---
 
-## Why PrismKit?
+## What's New in Trove v3.0.0
+- **Brand-New Identity & Name:** Rebranded from *PrismKit* to **Trove** — simple, tactile, memorable, and distinct.
+- **New Modular 2×2 Bento Icon:** Warm coral, burnished amber, mint teal, and ivory precision tile on an espresso obsidian squircle across **Web**, **Windows `.exe`**, **Android Adaptive Launcher**, and **Splash Screens**.
+- **Warm Obsidian & Coral-Amber Aesthetic:** Replaced the generic purple-indigo look with **Obsidian Dark** & **Warm Paper Light** themes featuring coral-amber (`#ff6b35`) and mint-teal (`#2dd4bf`) accents.
+
+---
+
+## Why Trove?
 - **Zero Uploads & Zero Cloud:** Every PDF, Image, Audio, Video, Data, Archive, and AES-256 Crypto operation runs strictly in your device's local RAM.
 - **Zero API Keys & 100% Free:** No OpenAI/Gemini/cloud API keys, no backend servers, no tracking, no sign-ups.
 - **Hard Offline Firewall (Windows Desktop):** `electron/main.cjs` blocks all external outbound network requests at the Electron session layer.
-- **2026 Spatial Liquid Glass UI:** Frameless floating pill navigation, Raycast-style Spotlight Command & File Hub (`Ctrl+K` + drag-anywhere file router), Asymmetric Bento showcase, self-hosted `Bricolage Grotesque`, `Instrument Serif`, `Plus Jakarta Sans`, and `Fira Code` fonts, plus **Void Silk Dark** & **Porcelain Light** themes.
+- **Tactile Spatial UI:** Floating glass navigation pill, Spotlight Command & File Hub (`Ctrl+K` + drag-anywhere file router), Bento showcase, and self-hosted `Bricolage Grotesque`, `Instrument Serif`, `Plus Jakarta Sans`, and `Fira Code` fonts.
 
 ---
 
@@ -44,19 +52,19 @@ npm install
 npm run dev
 ```
 
-### Deploy Web to Vercel
+### Build Web Bundle
 ```bash
-vercel --prod
+npm run build
 ```
 
 ### Build Windows Desktop App (`.exe`)
 ```bash
 npm run electron:build
 ```
-Outputs `dist-electron/PrismKit-Setup-<version>.exe` with embedded `build/icon.ico` and a hard offline firewall (`electron/main.cjs`).
+Outputs `dist-electron/Trove-Setup-<version>.exe` with embedded `build/icon.ico` and a hard offline firewall (`electron/main.cjs`).
 
 ### Build Android App (`.apk`)
-Requires JDK 21 + Android SDK:
+Built automatically via GitHub Actions (`.github/workflows/android-apk.yml`) on push to `main`, or locally with JDK 21 + Android SDK:
 ```bash
 npm run cap:sync
 cd android && ./gradlew assembleDebug

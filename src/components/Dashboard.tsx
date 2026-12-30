@@ -153,20 +153,20 @@ export function Dashboard({
         </div>
 
         <h1 className="font-display font-extrabold text-3xl sm:text-5xl md:text-6xl tracking-tight leading-[1.08]">
-          Everything local.{' '}
-          <span className="font-editorial italic font-normal whitespace-nowrap bg-gradient-to-r from-indigo-400 via-emerald-300 to-rose-300 bg-clip-text text-transparent pr-1">
-            Zero cloud.
+          Every tool.{' '}
+          <span className="font-editorial italic font-normal whitespace-nowrap bg-gradient-to-r from-orange-400 via-amber-300 to-teal-300 bg-clip-text text-transparent pr-1">
+            Right here.
           </span>
         </h1>
 
         <p className="text-sm sm:text-base text-muted max-w-xl mx-auto leading-relaxed">
-          One spatial workspace for Images, PDFs, Code, Data, Audio, Video, and AES-256 encryption — running strictly in your device memory.
+          One calm pocket studio for Images, PDFs, Code, Data, Audio, Video, and AES-256 encryption — running strictly in your device memory.
         </p>
 
         {/* Spotlight Command & File Hub */}
         <div className="spotlight-shell rounded-3xl p-2.5 text-left">
           <div className="flex items-center gap-3 px-3 py-2">
-            <Search className="w-5 h-5 text-indigo-400 shrink-0" />
+            <Search className="w-5 h-5 text-orange-400 shrink-0" />
             <input
               type="text"
               value={query}
@@ -250,7 +250,7 @@ export function Dashboard({
                       onSelectTool(tool, pending);
                       setPending(null);
                     }}
-                    className="btn-prism px-3 py-1.5 rounded-full text-xs flex items-center gap-1 cursor-pointer"
+                    className="btn-trove px-3 py-1.5 rounded-full text-xs flex items-center gap-1 cursor-pointer"
                   >
                     <span>{tool.name}</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
@@ -268,7 +268,7 @@ export function Dashboard({
             <div className="grid grid-cols-3 sm:flex sm:flex-wrap items-center gap-1.5 w-full sm:w-auto">
               <button
                 onClick={() => fileRef.current?.click()}
-                className="btn-prism px-2.5 sm:px-3.5 py-2 sm:py-1.5 rounded-full text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                className="btn-trove px-2.5 sm:px-3.5 py-2 sm:py-1.5 rounded-full text-xs flex items-center justify-center gap-1.5 cursor-pointer"
               >
                 <Upload className="w-3.5 h-3.5 shrink-0" />
                 <span className="truncate">Pick File</span>
@@ -299,10 +299,10 @@ export function Dashboard({
       <section className="grid grid-cols-1 md:grid-cols-12 gap-4">
         {/* Large Feature Bento: Image & Media Studio (7 cols) */}
         <div className="md:col-span-7 liquid-glass rounded-3xl p-6 flex flex-col justify-between gap-6 relative overflow-hidden">
-          <div className="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-indigo-500/15 blur-3xl pointer-events-none" />
+          <div className="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-orange-500/15 blur-3xl pointer-events-none" />
           <div className="flex items-start justify-between gap-4 relative">
             <div className="space-y-1.5">
-              <div className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-indigo-400">
+              <div className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-orange-400">
                 <ImageIcon className="w-3.5 h-3.5" />
                 <span>Visual &amp; Media Forge</span>
               </div>
@@ -459,7 +459,7 @@ export function Dashboard({
           <button
             onClick={() => setSelectedCategory('all')}
             className={`shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold transition-all cursor-pointer ${
-              selectedCategory === 'all' ? 'btn-prism' : 'surface-chip hover:border-indigo-400/40'
+              selectedCategory === 'all' ? 'btn-trove' : 'surface-chip hover:border-indigo-400/40'
             }`}
           >
             All ({TOOLS.length})
@@ -472,7 +472,7 @@ export function Dashboard({
                 key={cat.id}
                 onClick={() => setSelectedCategory(cat.id)}
                 className={`shrink-0 px-3.5 py-2 rounded-full text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer ${
-                  active ? 'btn-prism' : 'surface-chip hover:border-indigo-400/40'
+                  active ? 'btn-trove' : 'surface-chip hover:border-indigo-400/40'
                 }`}
               >
                 <CategoryIcon category={cat.id} className={`w-3.5 h-3.5 ${active ? 'text-white' : cat.accent}`} />
@@ -538,14 +538,14 @@ export function Dashboard({
       </section>
       {/* Download Native Apps Section (Windows EXE & Android APK) */}
       <section className="liquid-glass rounded-3xl p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 relative overflow-hidden">
-        <div className="absolute -left-12 -bottom-12 w-56 h-56 rounded-full bg-indigo-500/15 blur-3xl pointer-events-none" />
+        <div className="absolute -left-12 -bottom-12 w-56 h-56 rounded-full bg-orange-500/15 blur-3xl pointer-events-none" />
         <div className="space-y-2 relative max-w-xl">
           <div className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-emerald-400">
             <Download className="w-3.5 h-3.5" />
             <span>Native Offline Apps · Free &amp; Open</span>
           </div>
           <h2 className="font-display font-bold text-2xl sm:text-3xl tracking-tight">
-            Take PrismKit offline on Windows &amp; Android
+            Take Trove offline on Windows &amp; Android
           </h2>
           <p className="text-xs sm:text-sm text-muted leading-relaxed">
             Install the native Windows desktop app (with built-in network firewall) or Android APK to run all {TOOLS.length} tools anywhere with zero internet.
@@ -554,16 +554,16 @@ export function Dashboard({
 
         <div className="flex flex-wrap items-center gap-3 relative shrink-0 w-full lg:w-auto">
           <a
-            href="https://github.com/ChaitanyaVenky/LocalForge/releases/download/v2.2.0/PrismKit-Setup-2.2.0.exe"
+            href="https://github.com/ChaitanyaVenky/LocalForge/releases/download/v3.0.0/Trove-Setup-3.0.0.exe"
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-prism flex-1 sm:flex-none px-5 py-3 rounded-2xl text-xs sm:text-sm flex items-center justify-center gap-2.5"
+            className="btn-trove flex-1 sm:flex-none px-5 py-3 rounded-2xl text-xs sm:text-sm flex items-center justify-center gap-2.5"
           >
             <Monitor className="w-4 h-4 shrink-0" />
             <span>Download Windows (.exe)</span>
           </a>
           <a
-            href="https://github.com/ChaitanyaVenky/LocalForge/releases/download/v2.2.0/PrismKit-v2.2.0-Android.apk"
+            href="https://github.com/ChaitanyaVenky/LocalForge/releases/download/v3.0.0/Trove-v3.0.0-Android.apk"
             target="_blank"
             rel="noopener noreferrer"
             className="flex-1 sm:flex-none px-5 py-3 rounded-2xl surface-chip hover:border-emerald-400/50 text-xs sm:text-sm font-semibold flex items-center justify-center gap-2.5 transition-colors"

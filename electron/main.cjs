@@ -20,8 +20,8 @@ function createWindow() {
     height: 880,
     minWidth: 400,
     minHeight: 640,
-    backgroundColor: '#050507',
-    title: 'PrismKit — Everything Local. Zero Cloud.',
+    backgroundColor: '#09090b',
+    title: 'Trove — Every Tool. Right Here.',
     icon: path.join(__dirname, '..', 'build', 'icon.png'),
     autoHideMenuBar: true,
     webPreferences: {

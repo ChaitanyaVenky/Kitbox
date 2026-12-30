@@ -47,7 +47,7 @@ export function SettingsModal({
             100% Local Execution Verified
           </div>
           <p className="text-xs text-muted leading-relaxed">
-            PrismKit requires zero API keys, zero accounts, and zero external servers. All PDF, Image,
+            Trove requires zero API keys, zero accounts, and zero external servers. All PDF, Image,
             Audio, Video, Data, and AES-256 Crypto operations execute directly in your device&apos;s local memory.
           </p>
         </div>
@@ -60,23 +60,23 @@ export function SettingsModal({
               onClick={() => onSetTheme('dark')}
               className={`p-3 rounded-xl border flex items-center gap-2.5 text-sm font-medium cursor-pointer ${
                 theme === 'dark'
-                  ? 'bg-indigo-500/15 border-indigo-400/50 text-indigo-300'
+                  ? 'bg-orange-500/15 border-orange-400/50 text-orange-300'
                   : 'surface-chip'
               }`}
             >
               <Moon className="w-4 h-4" />
-              Void Silk Dark
+              Obsidian Dark
             </button>
             <button
               onClick={() => onSetTheme('light')}
               className={`p-3 rounded-xl border flex items-center gap-2.5 text-sm font-medium cursor-pointer ${
                 theme === 'light'
-                  ? 'bg-indigo-500/15 border-indigo-500/50 text-indigo-600'
+                  ? 'bg-orange-500/15 border-orange-500/50 text-orange-600'
                   : 'surface-chip'
               }`}
             >
               <Sun className="w-4 h-4" />
-              Porcelain Light
+              Warm Paper
             </button>
           </div>
         </div>

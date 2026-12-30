@@ -1,6 +1,6 @@
 const { contextBridge } = require('electron');
 
-contextBridge.exposeInMainWorld('prismKitDesktop', {
+contextBridge.exposeInMainWorld('troveDesktop', {
   platform: process.platform,
   isDesktop: true,
 });

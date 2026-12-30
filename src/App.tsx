@@ -212,13 +212,13 @@ export default function App() {
           }}
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-xl p-6"
         >
-          <div className="liquid-glass rounded-3xl px-10 py-12 text-center max-w-md space-y-3 border-indigo-400/50">
-            <div className="w-14 h-14 mx-auto rounded-2xl btn-prism flex items-center justify-center">
+          <div className="liquid-glass rounded-3xl px-10 py-12 text-center max-w-md space-y-3 border-orange-400/50">
+            <div className="w-14 h-14 mx-auto rounded-2xl btn-trove flex items-center justify-center">
               <Upload className="w-6 h-6" />
             </div>
             <div className="font-display font-bold text-2xl">Drop anywhere to launch</div>
             <p className="text-sm text-muted">
-              PrismKit will auto-detect your file and open the right offline studio instantly.
+              Trove will auto-detect your file and open the right offline studio instantly.
             </p>
           </div>
         </div>

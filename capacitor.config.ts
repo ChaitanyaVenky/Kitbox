@@ -2,13 +2,13 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'app.localforge.toolkit',
-  appName: 'PrismKit',
+  appName: 'Trove',
   webDir: 'dist',
   server: {
     androidScheme: 'https',
   },
   android: {
-    backgroundColor: '#050507',
+    backgroundColor: '#09090b',
     allowMixedContent: false,
   },
 };

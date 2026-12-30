@@ -35,7 +35,7 @@ export function MobileBottomDock({
         <button
           onClick={onTriggerDrop}
           aria-label="Pick file"
-          className="btn-prism rounded-full flex items-center justify-center h-11 cursor-pointer"
+          className="btn-trove rounded-full flex items-center justify-center h-11 cursor-pointer"
         >
           <Plus className="w-5 h-5" />
         </button>
@@ -71,7 +71,7 @@ function DockBtn({
     <button
       onClick={onClick}
       className={`flex flex-col items-center justify-center py-1.5 rounded-full text-[10px] font-medium transition-all cursor-pointer ${
-        active ? 'bg-indigo-500/20 text-indigo-400' : 'text-muted hover:text-[var(--text-primary)]'
+        active ? 'bg-orange-500/20 text-orange-400' : 'text-muted hover:text-[var(--text-primary)]'
       }`}
     >
       {icon}

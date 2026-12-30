@@ -32,9 +32,9 @@ export function TopBar({
           className="flex items-center gap-2.5 pl-1 pr-2 py-1 rounded-full hover:opacity-90 transition-opacity cursor-pointer shrink-0"
         >
           <span className="w-8 h-8 rounded-full overflow-hidden ring-1 ring-white/15 flex items-center justify-center shrink-0">
-            <img src="./favicon.svg" alt="PrismKit" className="w-8 h-8 object-cover" />
+            <img src="./favicon.svg" alt="Trove" className="w-8 h-8 object-cover" />
           </span>
-          <span className="font-display font-bold text-[15px] tracking-tight">PrismKit</span>
+          <span className="font-display font-bold text-[15px] tracking-tight">Trove</span>
         </button>
 
         {/* Center Segmented Nav (Desktop) */}
@@ -64,9 +64,9 @@ export function TopBar({
           <button
             onClick={onOpenSearch}
             title="Open Command Palette (Ctrl+K)"
-            className="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-full surface-chip hover:border-indigo-400/50 text-xs transition-colors cursor-pointer"
+            className="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-full surface-chip hover:border-orange-400/50 text-xs transition-colors cursor-pointer"
           >
-            <Search className="w-3.5 h-3.5 text-indigo-400" />
+            <Search className="w-3.5 h-3.5 text-orange-400" />
             <span className="font-mono text-[11px]">Ctrl+K</span>
           </button>
 
@@ -80,13 +80,13 @@ export function TopBar({
 
           <button
             onClick={onToggleTheme}
-            title={theme === 'dark' ? 'Switch to Porcelain Light' : 'Switch to Void Silk Dark'}
-            className="w-9 h-9 rounded-full surface-chip hover:border-indigo-400/50 flex items-center justify-center transition-colors cursor-pointer"
+            title={theme === 'dark' ? 'Switch to Warm Paper Light' : 'Switch to Espresso Obsidian Dark'}
+            className="w-9 h-9 rounded-full surface-chip hover:border-orange-400/50 flex items-center justify-center transition-colors cursor-pointer"
           >
             {theme === 'dark' ? (
               <Sun className="w-4 h-4 text-amber-300" />
             ) : (
-              <Moon className="w-4 h-4 text-indigo-600" />
+              <Moon className="w-4 h-4 text-orange-600" />
             )}
           </button>
 
@@ -119,7 +119,7 @@ function NavPill({
       onClick={onClick}
       className={`px-3.5 py-1.5 rounded-full text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer ${
         active
-          ? 'btn-prism'
+          ? 'btn-trove'
           : 'text-muted hover:text-[var(--text-primary)]'
       }`}
     >

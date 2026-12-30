@@ -1,61 +1,73 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
   <defs>
-    <linearGradient id="tv-bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#171619"/>
-      <stop offset="100%" stop-color="#09090B"/>
+    <linearGradient id="kb-bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141918"/>
+      <stop offset="100%" stop-color="#090B0B"/>
     </linearGradient>
-    <radialGradient id="tv-glow-warm" cx="24%" cy="22%" r="60%">
-      <stop offset="0%" stop-color="#FF6B35" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    <radialGradient id="kb-glow-amber" cx="68%" cy="34%" r="55%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#090B0B" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="tv-glow-teal" cx="78%" cy="78%" r="58%">
-      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    <radialGradient id="kb-glow-teal" cx="28%" cy="68%" r="55%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#090B0B" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="tv-border" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFB085" stop-opacity="0.5"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0.45"/>
+    <linearGradient id="kb-border" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0.45"/>
     </linearGradient>
-    <linearGradient id="tv-coral" x1="112" y1="112" x2="246" y2="246" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FF8A5B"/>
-      <stop offset="100%" stop-color="#F04E23"/>
+    <linearGradient id="kb-left" x1="120" y1="224" x2="256" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#0F766E"/>
     </linearGradient>
-    <linearGradient id="tv-amber" x1="266" y1="112" x2="400" y2="246" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FDE68A"/>
-      <stop offset="100%" stop-color="#F59E0B"/>
+    <linearGradient id="kb-right" x1="256" y1="224" x2="392" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
     </linearGradient>
-    <linearGradient id="tv-teal" x1="112" y1="266" x2="246" y2="400" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#5EEAD4"/>
-      <stop offset="100%" stop-color="#0D9488"/>
+    <linearGradient id="kb-inside" x1="256" y1="158" x2="256" y2="278" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E2928"/>
+      <stop offset="100%" stop-color="#0B1110"/>
     </linearGradient>
-    <linearGradient id="tv-ivory" x1="266" y1="266" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+    <linearGradient id="kb-flap-l" x1="88" y1="196" x2="256" y2="246" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#E7E5E4"/>
+      <stop offset="100%" stop-color="#CCFBF1"/>
+    </linearGradient>
+    <linearGradient id="kb-flap-r" x1="256" y1="246" x2="424" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="kb-spark" x1="226" y1="96" x2="286" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF8A5B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
     </linearGradient>
   </defs>
 
-  <!-- Rounded Obsidian Squircle -->
-  <rect width="512" height="512" rx="124" fill="url(#tv-bg)"/>
-  <rect width="512" height="512" rx="124" fill="url(#tv-glow-warm)"/>
-  <rect width="512" height="512" rx="124" fill="url(#tv-glow-teal)"/>
-  <rect x="6" y="6" width="500" height="500" rx="118" stroke="url(#tv-border)" stroke-width="4"/>
+  <!-- Rounded Obsidian-Slate Squircle -->
+  <rect width="512" height="512" rx="124" fill="url(#kb-bg)"/>
+  <rect width="512" height="512" rx="124" fill="url(#kb-glow-amber)"/>
+  <rect width="512" height="512" rx="124" fill="url(#kb-glow-teal)"/>
+  <rect x="6" y="6" width="500" height="500" rx="118" stroke="url(#kb-border)" stroke-width="4"/>
 
-  <!-- 2x2 Tactile Modular Trove Tiles -->
-  <!-- Top-Left: Warm Coral Rounded Square with Precision Cutout Ring -->
-  <rect x="110" y="110" width="136" height="136" rx="40" fill="url(#tv-coral)"/>
-  <circle cx="178" cy="178" r="24" stroke="#FFF7ED" stroke-width="14" stroke-opacity="0.92"/>
+  <!-- Isometric Open Box Cavity -->
+  <polygon points="256,160 384,226 256,292 128,226" fill="url(#kb-inside)"/>
 
-  <!-- Top-Right: Burnished Amber Pill Circle -->
-  <rect x="266" y="110" width="136" height="136" rx="68" fill="url(#tv-amber)"/>
-  <circle cx="334" cy="178" r="20" fill="#78350F" fill-opacity="0.42"/>
+  <!-- Box Left Face (Teal-Emerald) -->
+  <polygon points="128,226 256,292 256,412 128,344" fill="url(#kb-left)"/>
 
-  <!-- Bottom-Left: Mint Teal Capsule Tile -->
-  <rect x="110" y="266" width="136" height="136" rx="40" fill="url(#tv-teal)"/>
-  <rect x="150" y="324" width="56" height="20" rx="10" fill="#F0FDFA" fill-opacity="0.95"/>
+  <!-- Box Right Face (Amber-Gold) -->
+  <polygon points="256,292 384,226 384,344 256,412" fill="url(#kb-right)"/>
 
-  <!-- Bottom-Right: Ivory Precision Tile with Plus Mark -->
-  <rect x="266" y="266" width="136" height="136" rx="40" fill="url(#tv-ivory)"/>
-  <rect x="323" y="302" width="22" height="64" rx="11" fill="#09090B"/>
-  <rect x="302" y="323" width="64" height="22" rx="11" fill="#09090B"/>
+  <!-- Crisp Center Seam -->
+  <line x1="256" y1="292" x2="256" y2="412" stroke="#090B0B" stroke-opacity="0.35" stroke-width="5"/>
+
+  <!-- Open Left Wing Flap (Crisp Mint-Ivory) -->
+  <polygon points="128,226 256,292 214,322 86,256" fill="url(#kb-flap-l)"/>
+
+  <!-- Open Right Wing Flap (Crisp Cream-Ivory) -->
+  <polygon points="384,226 256,292 298,322 426,256" fill="url(#kb-flap-r)"/>
+
+  <!-- Floating Diamond Tool Spark rising out of Kitbox -->
+  <path d="M256 90 C261 124 274 137 308 142 C274 147 261 160 256 194 C251 160 238 147 204 142 C238 137 251 124 256 90 Z" fill="url(#kb-spark)"/>
+  <circle cx="256" cy="142" r="10" fill="#FFF7ED"/>
 </svg>

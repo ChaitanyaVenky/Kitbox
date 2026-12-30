@@ -35,7 +35,7 @@ export function MobileBottomDock({
         <button
           onClick={onTriggerDrop}
           aria-label="Pick file"
-          className="btn-trove rounded-full flex items-center justify-center h-11 cursor-pointer"
+          className="btn-kitbox rounded-full flex items-center justify-center h-11 cursor-pointer"
         >
           <Plus className="w-5 h-5" />
         </button>

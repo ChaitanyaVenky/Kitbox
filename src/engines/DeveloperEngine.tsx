@@ -37,18 +37,18 @@ function generateUuidV7(): string {
 export function DeveloperEngine({ mode, initialPayload }: DeveloperEngineProps) {
   const [input, setInput] = useState(
     mode === 'json'
-      ? '{\n  "app": "Trove",\n  "offline": true,\n  "apiKeysRequired": 0,\n  "platforms": ["Web", "Windows", "Android"]\n}'
+      ? '{\n  "app": "Kitbox",\n  "offline": true,\n  "apiKeysRequired": 0,\n  "platforms": ["Web", "Windows", "Android"]\n}'
       : mode === 'yaml'
-        ? 'app: Trove\noffline: true\nplatforms:\n  - Web\n  - Windows\n  - Android'
+        ? 'app: Kitbox\noffline: true\nplatforms:\n  - Web\n  - Windows\n  - Android'
         : mode === 'sql'
           ? 'select id, name, email from users where active = 1 order by created_at desc limit 25;'
           : mode === 'jwt'
             ? 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkxvY2FsRm9yZ2UiLCJpYXQiOjE3OTY4MDgwMDB9.signature'
             : mode === 'url'
-              ? 'https://trove.app/tools?utm_source=twitter&utm_medium=social&ref=home&q=hello%20world'
-              : 'Hello Trove!',
+              ? 'https://kitbox.app/tools?utm_source=twitter&utm_medium=social&ref=home&q=hello%20world'
+              : 'Hello Kitbox!',
   );
-  const [inputB, setInputB] = useState('Hello Trove v2!\nRuns 100% locally.');
+  const [inputB, setInputB] = useState('Hello Kitbox v2!\nRuns 100% locally.');
   const [output, setOutput] = useState('');
   const [error, setError] = useState('');
   const [copied, setCopied] = useState(false);
@@ -56,7 +56,7 @@ export function DeveloperEngine({ mode, initialPayload }: DeveloperEngineProps) 
   // Regex state
   const [pattern, setPattern] = useState('([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,})');
   const [flags, setFlags] = useState('gi');
-  const [regexText, setRegexText] = useState('Contact team@trove.app or security@example.org for details.');
+  const [regexText, setRegexText] = useState('Contact team@kitbox.app or security@example.org for details.');
 
   // Timestamp / Cron / Network / Playground
   const [epoch, setEpoch] = useState(String(Math.floor(Date.now() / 1000)));
@@ -65,7 +65,7 @@ export function DeveloperEngine({ mode, initialPayload }: DeveloperEngineProps) 
   const [chmod, setChmod] = useState(0o755);
   const [uuids, setUuids] = useState<string[]>([]);
   const [htmlCode, setHtmlCode] = useState(
-    '<style>body{font-family:sans-serif;background:#0f172a;color:#38bdf8;display:grid;place-items:center;height:90vh;margin:0}button{padding:10px 18px;border-radius:10px;border:0;background:#38bdf8;color:#090b10;font-weight:700;cursor:pointer}</style>\n<h2>Trove Sandbox</h2>\n<button onclick="this.textContent=\'Executed locally!\'">Click Me</button>',
+    '<style>body{font-family:sans-serif;background:#0f172a;color:#38bdf8;display:grid;place-items:center;height:90vh;margin:0}button{padding:10px 18px;border-radius:10px;border:0;background:#38bdf8;color:#090b10;font-weight:700;cursor:pointer}</style>\n<h2>Kitbox Sandbox</h2>\n<button onclick="this.textContent=\'Executed locally!\'">Click Me</button>',
   );
 
   useEffect(() => {
@@ -375,7 +375,7 @@ export function DeveloperEngine({ mode, initialPayload }: DeveloperEngineProps) 
           className="w-full p-4 rounded-2xl recessed-input font-mono text-xs"
         />
         <iframe
-          title="Trove Sandbox"
+          title="Kitbox Sandbox"
           sandbox="allow-scripts"
           srcDoc={htmlCode}
           className="w-full min-h-[340px] rounded-2xl border border-white/10 bg-[#0f172a]"

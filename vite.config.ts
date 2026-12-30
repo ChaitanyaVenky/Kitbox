@@ -13,8 +13,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'],
       manifest: {
-        name: 'Trove — Offline Pocket Utility Studio',
-        short_name: 'Trove',
+        name: 'Kitbox — Offline Pocket Utility Studio',
+        short_name: 'Kitbox',
         description: 'Privacy-first, 100% offline utility studio with 83 local tools for Web, Windows, and Android.',
         theme_color: '#09090b',
         background_color: '#09090b',

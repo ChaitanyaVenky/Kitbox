@@ -26,7 +26,7 @@ export function ImageEngine({ mode, initialPayload }: ImageEngineProps) {
   const [flipH, setFlipH] = useState(false);
   const [flipV, setFlipV] = useState(false);
   const [filterPreset, setFilterPreset] = useState('none');
-  const [watermarkText, setWatermarkText] = useState('TROVE');
+  const [watermarkText, setWatermarkText] = useState('KITBOX');
   const [topText, setTopText] = useState('WHEN IT RUNS 100% LOCAL');
   const [bottomText, setBottomText] = useState('ZERO UPLOADS REQUIRED');
   const [bgHex, setBgHex] = useState('#ffffff');
@@ -231,7 +231,7 @@ export function ImageEngine({ mode, initialPayload }: ImageEngineProps) {
     const content = await zip.generateAsync({ type: 'blob' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(content);
-    a.download = 'trove-icons.zip';
+    a.download = 'kitbox-icons.zip';
     a.click();
   };
 
@@ -465,7 +465,7 @@ export function ImageEngine({ mode, initialPayload }: ImageEngineProps) {
             ) : outputInfo ? (
               <a
                 href={outputInfo.url}
-                download={`trove-${file.name.replace(/\.[^.]+$/, '')}.${ext}`}
+                download={`kitbox-${file.name.replace(/\.[^.]+$/, '')}.${ext}`}
                 className="w-full py-2.5 rounded-xl bg-sky-400 hover:bg-sky-300 text-slate-950 font-semibold text-sm flex items-center justify-center gap-2"
               >
                 <Download className="w-4 h-4" /> Download .{ext}

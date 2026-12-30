@@ -1,4 +1,4 @@
-name: Deploy Trove to GitHub Pages
+name: Deploy Kitbox to GitHub Pages
 
 on:
   push:

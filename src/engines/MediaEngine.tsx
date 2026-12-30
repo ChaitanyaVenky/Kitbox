@@ -66,7 +66,7 @@ export function MediaEngine({ mode, initialPayload }: MediaEngineProps) {
 
   // Subtitle shifter state
   const [srtText, setSrtText] = useState(
-    '1\n00:00:01,000 --> 00:00:04,500\nTrove runs 100% offline.\n\n2\n00:00:05,000 --> 00:00:08,250\nShift subtitle timing or convert SRT to WebVTT.',
+    '1\n00:00:01,000 --> 00:00:04,500\nKitbox runs 100% offline.\n\n2\n00:00:05,000 --> 00:00:08,250\nShift subtitle timing or convert SRT to WebVTT.',
   );
   const [shiftMs, setShiftMs] = useState(500);
   const [subFormat, setSubFormat] = useState<'srt' | 'vtt'>('srt');
@@ -137,7 +137,7 @@ export function MediaEngine({ mode, initialPayload }: MediaEngineProps) {
       const wav = encodeWav(out);
       const a = document.createElement('a');
       a.href = URL.createObjectURL(wav);
-      a.download = `trove-${file.name.replace(/\.[^.]+$/, '')}.wav`;
+      a.download = `kitbox-${file.name.replace(/\.[^.]+$/, '')}.wav`;
       a.click();
       setStatus(`Exported processed WAV (${(wav.size / 1024).toFixed(1)} KB) locally.`);
       ctx.close();
@@ -162,7 +162,7 @@ export function MediaEngine({ mode, initialPayload }: MediaEngineProps) {
         <div className="flex flex-wrap gap-2.5">
           {!recording ? (
             <>
-              <button onClick={() => startRecording('screen')} className="btn-trove px-4 py-2.5 rounded-xl text-xs flex items-center gap-2 cursor-pointer">
+              <button onClick={() => startRecording('screen')} className="btn-kitbox px-4 py-2.5 rounded-xl text-xs flex items-center gap-2 cursor-pointer">
                 <Monitor className="w-4 h-4" /> Record Screen (WebM)
               </button>
               <button onClick={() => startRecording('audio')} className="px-4 py-2.5 rounded-xl glass-card text-xs font-semibold flex items-center gap-2 cursor-pointer">
@@ -183,7 +183,7 @@ export function MediaEngine({ mode, initialPayload }: MediaEngineProps) {
             ) : (
               <audio controls src={recUrl} className="w-full" />
             )}
-            <a href={recUrl} download={`trove-${recKind}.webm`} className="inline-flex items-center gap-1.5 text-xs text-indigo-400 hover:underline">
+            <a href={recUrl} download={`kitbox-${recKind}.webm`} className="inline-flex items-center gap-1.5 text-xs text-indigo-400 hover:underline">
               <Download className="w-3.5 h-3.5" /> Download Recording (.webm)
             </a>
           </div>
@@ -211,10 +211,10 @@ export function MediaEngine({ mode, initialPayload }: MediaEngineProps) {
             onClick={() => {
               const a = document.createElement('a');
               a.href = URL.createObjectURL(new Blob([output], { type: 'text/plain' }));
-              a.download = `trove-shifted.${subFormat}`;
+              a.download = `kitbox-shifted.${subFormat}`;
               a.click();
             }}
-            className="btn-trove px-4 py-1.5 rounded-xl text-xs flex items-center gap-1.5 cursor-pointer"
+            className="btn-kitbox px-4 py-1.5 rounded-xl text-xs flex items-center gap-1.5 cursor-pointer"
           >
             <Download className="w-3.5 h-3.5" /> Download .{subFormat.toUpperCase()}
           </button>
@@ -256,7 +256,7 @@ export function MediaEngine({ mode, initialPayload }: MediaEngineProps) {
               Reverse Audio
             </label>
           </div>
-          <button onClick={processAudio} className="btn-trove px-4 py-2.5 rounded-xl text-xs flex items-center gap-2 cursor-pointer">
+          <button onClick={processAudio} className="btn-kitbox px-4 py-2.5 rounded-xl text-xs flex items-center gap-2 cursor-pointer">
             <Download className="w-4 h-4" /> Process &amp; Export WAV
           </button>
           {status && <div className="font-mono text-xs text-emerald-300">{status}</div>}
@@ -266,13 +266,13 @@ export function MediaEngine({ mode, initialPayload }: MediaEngineProps) {
       {mode === 'video' && url && (
         <div className="glass-card rounded-2xl p-5 space-y-4">
           <video ref={videoRef} controls src={url} className="w-full max-h-[400px] rounded-xl bg-black" />
-          <button onClick={captureFrame} className="btn-trove px-4 py-2.5 rounded-xl text-xs flex items-center gap-2 cursor-pointer">
+          <button onClick={captureFrame} className="btn-kitbox px-4 py-2.5 rounded-xl text-xs flex items-center gap-2 cursor-pointer">
             <Camera className="w-4 h-4" /> Capture Current Frame (PNG)
           </button>
           {capturedFrame && (
             <div className="space-y-2">
               <img src={capturedFrame} alt="Captured frame" className="max-h-72 rounded-xl border border-white/10" />
-              <a href={capturedFrame} download="trove-frame.png" className="inline-flex items-center gap-1.5 text-xs text-indigo-400 hover:underline">
+              <a href={capturedFrame} download="kitbox-frame.png" className="inline-flex items-center gap-1.5 text-xs text-indigo-400 hover:underline">
                 <Download className="w-3.5 h-3.5" /> Download Frame PNG
               </a>
             </div>

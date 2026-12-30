@@ -21,7 +21,7 @@ function createWindow() {
     minWidth: 400,
     minHeight: 640,
     backgroundColor: '#09090b',
-    title: 'Trove — Every Tool. Right Here.',
+    title: 'Kitbox — Every Tool. Right Here.',
     icon: path.join(__dirname, '..', 'build', 'icon.png'),
     autoHideMenuBar: true,
     webPreferences: {

@@ -78,7 +78,7 @@ export function SecurityEngine({ mode }: SecurityEngineProps) {
   const [totpRem, setTotpRem] = useState(30);
 
   // Hash state
-  const [hashInput, setHashInput] = useState('Trove — Zero Upload Privacy');
+  const [hashInput, setHashInput] = useState('Kitbox — Zero Upload Privacy');
   const [hashes, setHashes] = useState<Record<string, string>>({});
 
   // Password gen state
@@ -251,7 +251,7 @@ export function SecurityEngine({ mode }: SecurityEngineProps) {
           <button
             onClick={encryptText}
             disabled={busy || !password || !plainText}
-            className="btn-trove px-5 py-2.5 rounded-xl text-sm flex items-center gap-2 cursor-pointer disabled:opacity-50"
+            className="btn-kitbox px-5 py-2.5 rounded-xl text-sm flex items-center gap-2 cursor-pointer disabled:opacity-50"
           >
             <Lock className="w-4 h-4" /> Encrypt Text
           </button>
@@ -306,7 +306,7 @@ export function SecurityEngine({ mode }: SecurityEngineProps) {
             setCopied(true);
             setTimeout(() => setCopied(false), 1400);
           }}
-          className="btn-trove px-4 py-2.5 rounded-xl text-xs flex items-center gap-2 cursor-pointer"
+          className="btn-kitbox px-4 py-2.5 rounded-xl text-xs flex items-center gap-2 cursor-pointer"
         >
           {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
           {copied ? 'Copied Redacted Text' : 'Copy Redacted Output'}
@@ -347,7 +347,7 @@ export function SecurityEngine({ mode }: SecurityEngineProps) {
             setCopied(true);
             setTimeout(() => setCopied(false), 1400);
           }}
-          className="btn-trove px-4 py-2.5 rounded-xl text-xs flex items-center gap-2 cursor-pointer"
+          className="btn-kitbox px-4 py-2.5 rounded-xl text-xs flex items-center gap-2 cursor-pointer"
         >
           {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
           {copied ? 'Copied Code' : 'Copy 6-Digit Code'}
@@ -401,7 +401,7 @@ export function SecurityEngine({ mode }: SecurityEngineProps) {
         </div>
         <input type="range" min={8} max={64} value={pwLen} onChange={(e) => setPwLen(Number(e.target.value))} className="w-full" />
         <div className="flex gap-2">
-          <button onClick={genPassword} className="btn-trove px-4 py-2.5 rounded-xl text-xs flex items-center gap-2 cursor-pointer">
+          <button onClick={genPassword} className="btn-kitbox px-4 py-2.5 rounded-xl text-xs flex items-center gap-2 cursor-pointer">
             <RefreshCw className="w-4 h-4" /> Generate CSPRNG Password
           </button>
           {pw && (
@@ -435,7 +435,7 @@ export function SecurityEngine({ mode }: SecurityEngineProps) {
       <div className="flex gap-2">
         <button
           onClick={() => computeHashes(new TextEncoder().encode(hashInput))}
-          className="btn-trove px-4 py-2 rounded-xl text-xs cursor-pointer"
+          className="btn-kitbox px-4 py-2 rounded-xl text-xs cursor-pointer"
         >
           Compute SHA Hashes (Text)
         </button>

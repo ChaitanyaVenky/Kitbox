@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Trove</string>
-    <string name="title_activity_main">Trove</string>
+    <string name="app_name">Kitbox</string>
+    <string name="title_activity_main">Kitbox</string>
     <string name="package_name">app.localforge.toolkit</string>
-    <string name="custom_url_scheme">app.trove.studio</string>
+    <string name="custom_url_scheme">app.kitbox.studio</string>
 </resources>

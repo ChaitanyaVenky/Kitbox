@@ -155,7 +155,7 @@ export function Dashboard({
         <h1 className="font-display font-extrabold text-3xl sm:text-5xl md:text-6xl tracking-tight leading-[1.08]">
           Every tool.{' '}
           <span className="font-editorial italic font-normal whitespace-nowrap bg-gradient-to-r from-orange-400 via-amber-300 to-teal-300 bg-clip-text text-transparent pr-1">
-            Right here.
+            In one box.
           </span>
         </h1>
 
@@ -250,7 +250,7 @@ export function Dashboard({
                       onSelectTool(tool, pending);
                       setPending(null);
                     }}
-                    className="btn-trove px-3 py-1.5 rounded-full text-xs flex items-center gap-1 cursor-pointer"
+                    className="btn-kitbox px-3 py-1.5 rounded-full text-xs flex items-center gap-1 cursor-pointer"
                   >
                     <span>{tool.name}</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
@@ -268,7 +268,7 @@ export function Dashboard({
             <div className="grid grid-cols-3 sm:flex sm:flex-wrap items-center gap-1.5 w-full sm:w-auto">
               <button
                 onClick={() => fileRef.current?.click()}
-                className="btn-trove px-2.5 sm:px-3.5 py-2 sm:py-1.5 rounded-full text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                className="btn-kitbox px-2.5 sm:px-3.5 py-2 sm:py-1.5 rounded-full text-xs flex items-center justify-center gap-1.5 cursor-pointer"
               >
                 <Upload className="w-3.5 h-3.5 shrink-0" />
                 <span className="truncate">Pick File</span>
@@ -459,7 +459,7 @@ export function Dashboard({
           <button
             onClick={() => setSelectedCategory('all')}
             className={`shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold transition-all cursor-pointer ${
-              selectedCategory === 'all' ? 'btn-trove' : 'surface-chip hover:border-indigo-400/40'
+              selectedCategory === 'all' ? 'btn-kitbox' : 'surface-chip hover:border-indigo-400/40'
             }`}
           >
             All ({TOOLS.length})
@@ -472,7 +472,7 @@ export function Dashboard({
                 key={cat.id}
                 onClick={() => setSelectedCategory(cat.id)}
                 className={`shrink-0 px-3.5 py-2 rounded-full text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer ${
-                  active ? 'btn-trove' : 'surface-chip hover:border-indigo-400/40'
+                  active ? 'btn-kitbox' : 'surface-chip hover:border-indigo-400/40'
                 }`}
               >
                 <CategoryIcon category={cat.id} className={`w-3.5 h-3.5 ${active ? 'text-white' : cat.accent}`} />
@@ -545,7 +545,7 @@ export function Dashboard({
             <span>Native Offline Apps · Free &amp; Open</span>
           </div>
           <h2 className="font-display font-bold text-2xl sm:text-3xl tracking-tight">
-            Take Trove offline on Windows &amp; Android
+            Take Kitbox offline on Windows &amp; Android
           </h2>
           <p className="text-xs sm:text-sm text-muted leading-relaxed">
             Install the native Windows desktop app (with built-in network firewall) or Android APK to run all {TOOLS.length} tools anywhere with zero internet.
@@ -554,16 +554,16 @@ export function Dashboard({
 
         <div className="flex flex-wrap items-center gap-3 relative shrink-0 w-full lg:w-auto">
           <a
-            href="https://github.com/ChaitanyaVenky/LocalForge/releases/download/v3.0.0/Trove-Setup-3.0.0.exe"
+            href="https://github.com/ChaitanyaVenky/Kitbox/releases/download/v3.1.0/Kitbox-Setup-3.1.0.exe"
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-trove flex-1 sm:flex-none px-5 py-3 rounded-2xl text-xs sm:text-sm flex items-center justify-center gap-2.5"
+            className="btn-kitbox flex-1 sm:flex-none px-5 py-3 rounded-2xl text-xs sm:text-sm flex items-center justify-center gap-2.5"
           >
             <Monitor className="w-4 h-4 shrink-0" />
             <span>Download Windows (.exe)</span>
           </a>
           <a
-            href="https://github.com/ChaitanyaVenky/LocalForge/releases/download/v3.0.0/Trove-v3.0.0-Android.apk"
+            href="https://github.com/ChaitanyaVenky/Kitbox/releases/download/v3.1.0/Kitbox-v3.1.0-Android.apk"
             target="_blank"
             rel="noopener noreferrer"
             className="flex-1 sm:flex-none px-5 py-3 rounded-2xl surface-chip hover:border-emerald-400/50 text-xs sm:text-sm font-semibold flex items-center justify-center gap-2.5 transition-colors"

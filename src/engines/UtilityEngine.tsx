@@ -11,7 +11,7 @@ interface UtilityEngineProps {
 
 export function UtilityEngine({ mode, initialPayload }: UtilityEngineProps) {
   // QR Gen
-  const [qrText, setQrText] = useState('https://trove.app');
+  const [qrText, setQrText] = useState('https://kitbox.app');
   const [qrUrl, setQrUrl] = useState('');
   const [qrDark, setQrDark] = useState('#090b10');
   const [qrLight, setQrLight] = useState('#ffffff');
@@ -31,7 +31,7 @@ export function UtilityEngine({ mode, initialPayload }: UtilityEngineProps) {
 
   // Invoice
   const [client, setClient] = useState('Acme Studio');
-  const [items, setItems] = useState([{ desc: 'Trove Custom Setup', qty: 1, price: 450 }]);
+  const [items, setItems] = useState([{ desc: 'Kitbox Custom Setup', qty: 1, price: 450 }]);
   const [taxPct, setTaxPct] = useState(10);
 
   // Finance
@@ -40,7 +40,7 @@ export function UtilityEngine({ mode, initialPayload }: UtilityEngineProps) {
   const [months, setMonths] = useState(24);
 
   // Barcode (Code 39)
-  const [barcodeText, setBarcodeText] = useState('TROVE-2026');
+  const [barcodeText, setBarcodeText] = useState('KITBOX-2026');
 
   // Pomodoro / Stopwatch Timer
   const [timerSec, setTimerSec] = useState(25 * 60);
@@ -146,7 +146,7 @@ export function UtilityEngine({ mode, initialPayload }: UtilityEngineProps) {
             <label className="flex items-center gap-2">Background <input type="color" value={qrLight} onChange={(e) => setQrLight(e.target.value)} /></label>
           </div>
           {qrUrl && (
-            <a href={qrUrl} download="trove-qr.png" className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-semibold text-xs">
+            <a href={qrUrl} download="kitbox-qr.png" className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-sky-400 text-slate-950 font-semibold text-xs">
               <Download className="w-4 h-4" /> Download PNG
             </a>
           )}
@@ -357,7 +357,7 @@ export function UtilityEngine({ mode, initialPayload }: UtilityEngineProps) {
         <a
           href={`data:image/svg+xml;utf8,${encodeURIComponent(svgStr)}`}
           download={`barcode-${barcodeText || 'code'}.svg`}
-          className="btn-trove inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs"
+          className="btn-kitbox inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs"
         >
           <Download className="w-4 h-4" /> Download Vector Barcode (SVG)
         </a>
@@ -390,7 +390,7 @@ export function UtilityEngine({ mode, initialPayload }: UtilityEngineProps) {
         </div>
         <div className="font-mono text-6xl font-bold tracking-wider">{mm}:{ss}</div>
         <div className="flex justify-center gap-3">
-          <button onClick={() => setTimerRunning((r) => !r)} className="btn-trove px-6 py-2.5 rounded-full text-sm cursor-pointer">
+          <button onClick={() => setTimerRunning((r) => !r)} className="btn-kitbox px-6 py-2.5 rounded-full text-sm cursor-pointer">
             {timerRunning ? 'Pause' : 'Start Timer'}
           </button>
           <button

@@ -1,27 +1,22 @@
-# Trove — Every Tool. Right Here.
+# Kitbox — Every Tool. In One Box.
 
-**One unified codebase** for **Web (Vercel / PWA)**, **Windows Desktop (Electron `.exe`)**, and **Android (Capacitor `.apk`)** — featuring **83 privacy-first, 100% offline local tools** across **12 studios**.
+**One unified codebase** for **Web (Vercel / PWA)**, **GitHub Pages**, **Windows Desktop (Electron `.exe`)**, and **Android (Capacitor `.apk`)** — featuring **83 privacy-first, 100% offline local tools** across **12 studios**.
 
+- **GitHub Repository:** https://github.com/ChaitanyaVenky/Kitbox
+- **GitHub Pages:** https://chaitanyavenky.github.io/Kitbox/
 - **Live Web App (Vercel):** https://prismkit-one.vercel.app
-- **GitHub Pages:** https://chaitanyavenky.github.io/LocalForge/
-- **Latest Release & Downloads (`v3.0.0`):** https://github.com/ChaitanyaVenky/LocalForge/releases/tag/v3.0.0
-  - **Windows Desktop Installer (`.exe`):** [Download Trove-Setup-3.0.0.exe](https://github.com/ChaitanyaVenky/LocalForge/releases/download/v3.0.0/Trove-Setup-3.0.0.exe)
-  - **Android App (`.apk`):** [Download Trove-v3.0.0-Android.apk](https://github.com/ChaitanyaVenky/LocalForge/releases/download/v3.0.0/Trove-v3.0.0-Android.apk)
+- **Latest Release & Downloads (`v3.1.0`):** https://github.com/ChaitanyaVenky/Kitbox/releases/tag/v3.1.0
+  - **Windows Desktop Installer (`.exe`):** [Download Kitbox-Setup-3.1.0.exe](https://github.com/ChaitanyaVenky/Kitbox/releases/download/v3.1.0/Kitbox-Setup-3.1.0.exe)
+  - **Android App (`.apk`):** [Download Kitbox-v3.1.0-Android.apk](https://github.com/ChaitanyaVenky/Kitbox/releases/download/v3.1.0/Kitbox-v3.1.0-Android.apk)
 
 ---
 
-## What's New in Trove v3.0.0
-- **Brand-New Identity & Name:** Rebranded from *PrismKit* to **Trove** — simple, tactile, memorable, and distinct.
-- **New Modular 2×2 Bento Icon:** Warm coral, burnished amber, mint teal, and ivory precision tile on an espresso obsidian squircle across **Web**, **Windows `.exe`**, **Android Adaptive Launcher**, and **Splash Screens**.
-- **Warm Obsidian & Coral-Amber Aesthetic:** Replaced the generic purple-indigo look with **Obsidian Dark** & **Warm Paper Light** themes featuring coral-amber (`#ff6b35`) and mint-teal (`#2dd4bf`) accents.
-
----
-
-## Why Trove?
+## Why Kitbox?
+- **Original Identity & Icon:** Isometric open toolkit cube with teal-emerald & amber-gold faces, crisp ivory flaps, and a rising coral spark on an obsidian-slate squircle — across Web, Windows `.exe`, Android Adaptive Launcher, and Splash Screens.
 - **Zero Uploads & Zero Cloud:** Every PDF, Image, Audio, Video, Data, Archive, and AES-256 Crypto operation runs strictly in your device's local RAM.
-- **Zero API Keys & 100% Free:** No OpenAI/Gemini/cloud API keys, no backend servers, no tracking, no sign-ups.
+- **Zero API Keys & 100% Free:** No cloud API keys, no backend servers, no tracking, no sign-ups.
 - **Hard Offline Firewall (Windows Desktop):** `electron/main.cjs` blocks all external outbound network requests at the Electron session layer.
-- **Tactile Spatial UI:** Floating glass navigation pill, Spotlight Command & File Hub (`Ctrl+K` + drag-anywhere file router), Bento showcase, and self-hosted `Bricolage Grotesque`, `Instrument Serif`, `Plus Jakarta Sans`, and `Fira Code` fonts.
+- **Warm Obsidian & Coral-Amber Aesthetic:** Dark (`#09090b`) and Warm Paper Light (`#f7f5f2`) themes with self-hosted `Bricolage Grotesque`, `Instrument Serif`, `Plus Jakarta Sans`, and `Fira Code` fonts.
 
 ---
 
@@ -46,27 +41,19 @@
 
 ## Development & Build Commands
 
-### Web / Local Dev
 ```bash
+# Install & run dev server
 npm install
 npm run dev
-```
 
-### Build Web Bundle
-```bash
+# Build production web bundle
 npm run build
-```
 
-### Build Windows Desktop App (`.exe`)
-```bash
+# Build Windows desktop installer (outputs dist-electron/Kitbox-Setup-<version>.exe)
 npm run electron:build
-```
-Outputs `dist-electron/Trove-Setup-<version>.exe` with embedded `build/icon.ico` and a hard offline firewall (`electron/main.cjs`).
 
-### Build Android App (`.apk`)
-Built automatically via GitHub Actions (`.github/workflows/android-apk.yml`) on push to `main`, or locally with JDK 21 + Android SDK:
-```bash
+# Sync Android web assets (APK is built automatically by GitHub Actions on push to main)
 npm run cap:sync
-cd android && ./gradlew assembleDebug
 ```
-Outputs `android/app/build/outputs/apk/debug/app-debug.apk`.
+
+For full project handoff notes when moving/renaming your local folder, see [KITBOX_HANDOFF.md](KITBOX_HANDOFF.md).

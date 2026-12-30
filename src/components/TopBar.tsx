@@ -32,9 +32,9 @@ export function TopBar({
           className="flex items-center gap-2.5 pl-1 pr-2 py-1 rounded-full hover:opacity-90 transition-opacity cursor-pointer shrink-0"
         >
           <span className="w-8 h-8 rounded-full overflow-hidden ring-1 ring-white/15 flex items-center justify-center shrink-0">
-            <img src="./favicon.svg" alt="Trove" className="w-8 h-8 object-cover" />
+            <img src="./favicon.svg" alt="Kitbox" className="w-8 h-8 object-cover" />
           </span>
-          <span className="font-display font-bold text-[15px] tracking-tight">Trove</span>
+          <span className="font-display font-bold text-[15px] tracking-tight">Kitbox</span>
         </button>
 
         {/* Center Segmented Nav (Desktop) */}
@@ -119,7 +119,7 @@ function NavPill({
       onClick={onClick}
       className={`px-3.5 py-1.5 rounded-full text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer ${
         active
-          ? 'btn-trove'
+          ? 'btn-kitbox'
           : 'text-muted hover:text-[var(--text-primary)]'
       }`}
     >

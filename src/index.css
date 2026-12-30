@@ -163,7 +163,7 @@ html.light .spotlight-shell {
   color: var(--text-secondary);
 }
 
-.btn-trove {
+.btn-kitbox {
   background: linear-gradient(135deg, #ff7a45 0%, #f04e23 55%, #ea580c 100%);
   color: #ffffff;
   font-weight: 600;
@@ -173,7 +173,7 @@ html.light .spotlight-shell {
   transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, filter 0.18s ease;
 }
 
-.btn-trove:hover {
+.btn-kitbox:hover {
   filter: brightness(1.07);
   transform: translateY(-1px);
   box-shadow:

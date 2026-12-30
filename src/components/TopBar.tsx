@@ -93,7 +93,7 @@ export function TopBar({
           <button
             onClick={onOpenSettings}
             title="Settings & Privacy"
-            className="hidden md:flex w-9 h-9 rounded-full surface-chip hover:border-indigo-400/50 items-center justify-center transition-colors cursor-pointer"
+            className="hidden md:flex w-9 h-9 rounded-full surface-chip hover:border-orange-400/50 items-center justify-center transition-colors cursor-pointer"
           >
             <Settings className="w-4 h-4 text-muted" />
           </button>

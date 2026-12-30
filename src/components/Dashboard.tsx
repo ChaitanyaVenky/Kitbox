@@ -183,7 +183,7 @@ export function Dashboard({
               <button
                 onClick={() => setQuery('')}
                 aria-label="Clear search"
-                className="p-1.5 rounded-full surface-chip hover:border-indigo-400/50 cursor-pointer"
+                className="p-1.5 rounded-full surface-chip hover:border-orange-400/50 cursor-pointer"
               >
                 <X className="w-3.5 h-3.5" />
               </button>
@@ -195,7 +195,7 @@ export function Dashboard({
             <div className="border-t pt-2.5 mt-1 px-1.5 pb-1.5 space-y-1" style={{ borderColor: 'var(--border-subtle)' }}>
               {searchMatches.length === 0 ? (
                 <div className="py-5 text-center text-xs text-muted">
-                  No tool matched &ldquo;{query}&rdquo;. Try <span className="font-mono text-indigo-400">pdf</span>, <span className="font-mono text-indigo-400">image</span>, or <span className="font-mono text-indigo-400">zip</span>.
+                  No tool matched &ldquo;{query}&rdquo;. Try <span className="font-mono text-orange-400">pdf</span>, <span className="font-mono text-orange-400">image</span>, or <span className="font-mono text-orange-400">zip</span>.
                 </div>
               ) : (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 max-h-72 overflow-y-auto">
@@ -205,7 +205,7 @@ export function Dashboard({
                       <button
                         key={tool.id}
                         onClick={() => onSelectTool(tool)}
-                        className="flex items-center justify-between gap-3 px-3 py-2.5 rounded-2xl hover:bg-indigo-500/12 text-left transition-colors cursor-pointer group"
+                        className="flex items-center justify-between gap-3 px-3 py-2.5 rounded-2xl hover:bg-orange-500/12 text-left transition-colors cursor-pointer group"
                       >
                         <div className="flex items-center gap-2.5 min-w-0">
                           <span className={`w-8 h-8 rounded-xl flex items-center justify-center shrink-0 ${cat.bgTint} ${cat.accent}`}>
@@ -216,7 +216,7 @@ export function Dashboard({
                             <div className="text-[11px] text-muted truncate">{tool.description}</div>
                           </div>
                         </div>
-                        <ArrowUpRight className="w-4 h-4 text-muted group-hover:text-indigo-400 shrink-0" />
+                        <ArrowUpRight className="w-4 h-4 text-muted group-hover:text-orange-400 shrink-0" />
                       </button>
                     );
                   })}
@@ -275,14 +275,14 @@ export function Dashboard({
               </button>
               <button
                 onClick={() => onSelectTool(TOOL_MAP['qr-scanner'])}
-                className="px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-full surface-chip hover:border-indigo-400/50 text-xs font-medium flex items-center justify-center gap-1.5 cursor-pointer"
+                className="px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-full surface-chip hover:border-orange-400/50 text-xs font-medium flex items-center justify-center gap-1.5 cursor-pointer"
               >
                 <QrCode className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
                 <span className="truncate">Scan QR</span>
               </button>
               <button
                 onClick={handlePaste}
-                className="px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-full surface-chip hover:border-indigo-400/50 text-xs font-medium flex items-center justify-center gap-1.5 cursor-pointer"
+                className="px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-full surface-chip hover:border-orange-400/50 text-xs font-medium flex items-center justify-center gap-1.5 cursor-pointer"
               >
                 <Clipboard className="w-3.5 h-3.5 text-rose-400 shrink-0" />
                 <span className="truncate">Paste</span>
@@ -315,7 +315,7 @@ export function Dashboard({
             </div>
             <button
               onClick={() => onSelectCategory('images')}
-              className="w-10 h-10 rounded-full surface-chip hover:border-indigo-400/50 flex items-center justify-center shrink-0 cursor-pointer"
+              className="w-10 h-10 rounded-full surface-chip hover:border-orange-400/50 flex items-center justify-center shrink-0 cursor-pointer"
               title="Open Images Studio"
             >
               <ArrowUpRight className="w-4 h-4" />
@@ -330,10 +330,10 @@ export function Dashboard({
                 <button
                   key={id}
                   onClick={() => onSelectTool(t)}
-                  className="px-3.5 py-2 rounded-2xl surface-chip hover:border-indigo-400/60 text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer"
+                  className="px-3.5 py-2 rounded-2xl surface-chip hover:border-orange-400/60 text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer"
                 >
                   <span>{t.name}</span>
-                  <ArrowUpRight className="w-3 h-3 text-indigo-400" />
+                  <ArrowUpRight className="w-3 h-3 text-orange-400" />
                 </button>
               );
             })}
@@ -459,7 +459,7 @@ export function Dashboard({
           <button
             onClick={() => setSelectedCategory('all')}
             className={`shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold transition-all cursor-pointer ${
-              selectedCategory === 'all' ? 'btn-kitbox' : 'surface-chip hover:border-indigo-400/40'
+              selectedCategory === 'all' ? 'btn-kitbox' : 'surface-chip hover:border-orange-400/40'
             }`}
           >
             All ({TOOLS.length})
@@ -472,7 +472,7 @@ export function Dashboard({
                 key={cat.id}
                 onClick={() => setSelectedCategory(cat.id)}
                 className={`shrink-0 px-3.5 py-2 rounded-full text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer ${
-                  active ? 'btn-kitbox' : 'surface-chip hover:border-indigo-400/40'
+                  active ? 'btn-kitbox' : 'surface-chip hover:border-orange-400/40'
                 }`}
               >
                 <CategoryIcon category={cat.id} className={`w-3.5 h-3.5 ${active ? 'text-white' : cat.accent}`} />
@@ -508,7 +508,7 @@ export function Dashboard({
                       <CategoryIcon category={tool.category} className="w-4 h-4" />
                     </span>
                     <div className="min-w-0">
-                      <div className="font-display font-bold text-[15px] truncate group-hover:text-indigo-400 transition-colors">
+                      <div className="font-display font-bold text-[15px] truncate group-hover:text-orange-400 transition-colors">
                         {tool.name}
                       </div>
                       <div className="font-mono text-[10px] uppercase tracking-wider text-muted">

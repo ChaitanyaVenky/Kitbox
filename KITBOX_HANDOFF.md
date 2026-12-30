@@ -38,7 +38,7 @@
 ## 3. Repository, URLs & Releases
 - **GitHub Repo:** `https://github.com/ChaitanyaVenky/Kitbox`
 - **GitHub Pages URL:** `https://chaitanyavenky.github.io/Kitbox/` *(deployed by `.github/workflows/deploy.yml` on push to `main`)*
-- **Vercel Production URL:** `https://prismkit-one.vercel.app` *(optional: rename project in Vercel dashboard if you want a `kitbox.vercel.app` URL)*
+- **Vercel Production URL:** `https://kitbox-studio.vercel.app` *(Vercel project `kitbox`)*
 - **Latest Release:** `v3.1.0` → `https://github.com/ChaitanyaVenky/Kitbox/releases/tag/v3.1.0`
   - Windows Installer: `Kitbox-Setup-3.1.0.exe`
   - Android APK: `Kitbox-v3.1.0-Android.apk` *(built automatically by `.github/workflows/android-apk.yml` on push to `main`)*
@@ -126,6 +126,5 @@ git push origin main
 - Zero cloud APIs, zero telemetry, zero API keys required.
 
 ## 8. Suggested Future Tasks
-- Optionally rename the Vercel project from `prismkit` to `kitbox` in the Vercel dashboard (`Settings → General → Project Name`) for a `kitbox.vercel.app` URL.
 - Optionally update Android `applicationId` to `app.kitbox.studio` (and Java package path) if you want a separate app package instead of upgrading over `app.localforge.toolkit`.
 - Upgrade GitHub Actions `actions/checkout`, `actions/setup-java`, `actions/setup-node`, `actions/upload-artifact` to Node 24-native versions when convenient.

@@ -1,4 +1,4 @@
-import { Home, Star, History, Settings, PanelLeftClose, PanelLeftOpen, Hexagon } from 'lucide-react';
+import { Home, Star, History, Settings, PanelLeftClose, PanelLeftOpen } from 'lucide-react';
 import { CATEGORIES } from '../data/categories';
 import { TOOLS } from '../data/tools';
 import type { CategoryId } from '../types/tool';
@@ -45,8 +45,8 @@ export function Sidebar({
           onClick={onSelectHome}
           className="flex items-center gap-2.5 text-left group min-w-0 cursor-pointer"
         >
-          <div className="w-9 h-9 rounded-xl bg-amber-500/15 border border-amber-400/35 flex items-center justify-center shrink-0 group-hover:border-amber-400/70 transition-colors">
-            <Hexagon className="w-5 h-5 text-amber-400" strokeWidth={2.2} />
+          <div className="w-9 h-9 rounded-xl overflow-hidden ring-1 ring-white/15 flex items-center justify-center shrink-0 group-hover:ring-amber-400/70 transition-all">
+            <img src="./favicon.svg" alt="Kitbox" className="w-9 h-9 object-cover" />
           </div>
           {!collapsed && (
             <div className="min-w-0">

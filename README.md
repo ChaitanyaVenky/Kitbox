@@ -4,7 +4,7 @@
 
 - **GitHub Repository:** https://github.com/ChaitanyaVenky/Kitbox
 - **GitHub Pages:** https://chaitanyavenky.github.io/Kitbox/
-- **Live Web App (Vercel):** https://prismkit-one.vercel.app
+- **Live Web App (Vercel):** https://kitbox-studio.vercel.app
 - **Latest Release & Downloads (`v3.1.0`):** https://github.com/ChaitanyaVenky/Kitbox/releases/tag/v3.1.0
   - **Windows Desktop Installer (`.exe`):** [Download Kitbox-Setup-3.1.0.exe](https://github.com/ChaitanyaVenky/Kitbox/releases/download/v3.1.0/Kitbox-Setup-3.1.0.exe)
   - **Android App (`.apk`):** [Download Kitbox-v3.1.0-Android.apk](https://github.com/ChaitanyaVenky/Kitbox/releases/download/v3.1.0/Kitbox-v3.1.0-Android.apk)
